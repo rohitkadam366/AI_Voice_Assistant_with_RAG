@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+yt-dlp
+openai-whisper
+transformers
+sentence-transformers
+chromadb
+reportlab
+torch
+numpy
+aiofiles
